@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 280px;
+      padding: 16px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 14px;
+      color: #333;
+      margin: 0;
+    }
+    h3 {
+      margin-top: 0;
+      margin-bottom: 12px;
+      font-size: 16px;
+    }
+    label {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      cursor: pointer;
+      line-height: 1.4;
+    }
+    input[type="checkbox"] {
+      margin-top: 2px;
+    }
+    button {
+      margin-top: 14px;
+      padding: 8px 16px;
+      font-size: 14px;
+      cursor: pointer;
+      background: #5f9b65;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      width: 100%;
+    }
+    button:hover {
+      background: #4a7d4f;
+    }
+    .note {
+      margin-top: 10px;
+      font-size: 12px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <h3>LessWrongKarmaMover</h3>
+  <label>
+    <input type="checkbox" id="readonlyKarma">
+    <span>Show read-only karma at the top</span>
+  </label>
+  <button id="save">Save &amp; Reload Tab</button>
+  <p class="note">Changing settings reloads the current tab so the layout resets cleanly.</p>
+  <script src="options.js"></script>
+</body>
+</html>

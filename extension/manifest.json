@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "LessWrongKarmaMover",
+  "version": "1.0.0",
+  "description": "Moves karma and agreement scores from the top of LessWrong / Alignment Forum comments to the bottom.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://www.lesswrong.com/*",
+    "https://www.alignmentforum.org/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.lesswrong.com/*",
+        "https://www.alignmentforum.org/*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "options.html",
+    "default_title": "LessWrongKarmaMover"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "move-lesswrong-karma@example.com"
+    }
+  }
+}
